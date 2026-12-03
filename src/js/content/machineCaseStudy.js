@@ -1,17 +1,14 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Machine Enchantée", [
-  "img/machine/pic01.jpg",
-  "img/machine/pic02.jpg",
-  "img/machine/pic03.jpg",
-  "img/machine/pic04.jpg",
-  "img/machine/pic05.jpg",
-  "img/machine/pic06.jpg",
-  "img/machine/pic07.jpg",
-  "img/machine/pic08.jpg",
-  "img/machine/pic09.jpg"
-]);
+const gallery = [
+  { src: "img/machine/pic01.jpg", alt: "A virtual library room filled with brightly coloured display boxes." },
+  { src: "img/machine/pic02.jpg", alt: "An overhead view of glowing floor paths connecting library stations." },
+  { src: "img/machine/pic03.jpg", alt: "Glowing paths cross between colourful book displays." },
+  { src: "img/machine/pic04.jpg", alt: "Figures stand among brightly coloured boxes in the virtual library." },
+  { src: "img/machine/pic05.jpg", alt: "A visitor figure faces a book display beside illuminated floor lines." },
+  { src: "img/machine/pic06.jpg", alt: "A wide view of the virtual library with a glowing table in the centre." },
+  { src: "img/machine/pic07.jpg", alt: "Turquoise floor paths lead toward shelves of colourful boxes." },
+  { src: "img/machine/pic08.jpg", alt: "An overhead view of the library stations and their connecting paths." },
+  { src: "img/machine/pic09.jpg", alt: "Yellow and turquoise display boxes stand beside a glowing floor path." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const machineCaseStudy = {
@@ -52,7 +49,7 @@ const machineCaseStudy = {
   ],
   "hero": {
     "src": "img/machine/pic01.jpg",
-    "alt": "Machine Enchantée, project overview",
+    "alt": "A virtual library room filled with brightly coloured display boxes.",
     "width": 1920,
     "height": 967,
     "caption": "Machine Enchantée · Exploring libraries through play"

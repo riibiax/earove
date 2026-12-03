@@ -157,9 +157,9 @@ export default function ProjectGallery({ images, title }) {
       </figure>
       <div className="case-gallery-thumbnails" aria-label="Choose a gallery image">
         {images.map((entry, imageIndex) => (
-          <button type="button" key={entry.src} aria-label={`Show image ${imageIndex + 1} of ${images.length}`}
+          <button type="button" key={entry.src} aria-label={`Show image ${imageIndex + 1} of ${images.length}. ${entry.alt}`}
             aria-pressed={imageIndex === index} onClick={() => { setPlaying(false); setIndex(imageIndex); }}>
-            <img src={assetUrl(responsiveImage(entry).thumbnail || entry.thumbnail || entry.src)} alt="" loading="lazy" decoding="async" width={entry.width || 1920} height={entry.height || 1057} />
+            <img src={assetUrl(responsiveImage(entry).thumbnail || entry.thumbnail || entry.src)} alt={entry.alt} loading="lazy" decoding="async" width={entry.width || 1920} height={entry.height || 1057} />
           </button>
         ))}
       </div>

@@ -1,23 +1,21 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Spy Museum", [
-  "img/spymuseum/pic01.jpg",
-  "img/spymuseum/pic02.jpg",
-  "img/spymuseum/pic03.jpg",
-  "img/spymuseum/pic04.jpg",
-  "img/spymuseum/pic05.jpg",
-  "img/spymuseum/pic06.jpg",
-  "img/spymuseum/pic07.jpg",
-  "img/spymuseum/pic08.jpg",
-  "img/spymuseum/pic09.jpg",
-  "img/spymuseum/pic10.jpg"
-]);
+const gallery = [
+  { src: "img/spymuseum/pic01.jpg", alt: "Green lights illuminate the Spy Museum entrance at night." },
+  { src: "img/spymuseum/pic02.jpg", alt: "Visitors enter an exhibit lined with screens and surveillance cameras." },
+  { src: "img/spymuseum/pic03.jpg", alt: "Bright green laser beams cross a dark room." },
+  { src: "img/spymuseum/pic04.jpg", alt: "A blue-lit stairway leads into the exhibit." },
+  { src: "img/spymuseum/pic05.jpg", alt: "A visitor selects an item on a large wall-mounted screen." },
+  { src: "img/spymuseum/pic06.jpg", alt: "A presenter gestures in front of a projected map." },
+  { src: "img/spymuseum/pic07.jpg", alt: "A parachute model hangs above a suspended load." },
+  { src: "img/spymuseum/pic08.jpg", alt: "A visitor faces a bank of screens at an exhibit station." },
+  { src: "img/spymuseum/pic09.jpg", alt: "A visitor stands beside a kiosk with a red button." },
+  { src: "img/spymuseum/pic10.jpg", alt: "A lit counter stands beside a darkened exhibit room." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const spyMuseumCaseStudy = {
   "path": "/spymuseum",
   "title": "Spy Museum",
+  searchTitle: "Spy Museum – Interactive exhibits in Berlin",
   "category": "Interactive installations",
   "introduction": "Exploring the history of espionage through interactive experiences.",
   "highlights": [
@@ -47,7 +45,7 @@ const spyMuseumCaseStudy = {
   "technologies": [],
   "hero": {
     "src": "img/spymuseum/pic01.jpg",
-    "alt": "Spy Museum, project overview",
+    "alt": "Green lights illuminate the Spy Museum entrance at night.",
     "width": 1920,
     "height": 1280,
     "caption": "Spy Museum · Interactive installations in Berlin"

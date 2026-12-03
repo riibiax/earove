@@ -1,15 +1,12 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Doka at BAUMA", [
-  "img/doka/pic01.jpg",
-  "img/doka/pic02.jpg",
-  "img/doka/pic03.jpg",
-  "img/doka/pic04.jpg",
-  "img/doka/pic05.jpg",
-  "img/doka/pic06.jpg",
-  "img/doka/pic07.jpg"
-]);
+const gallery = [
+  { src: "img/doka/pic01.jpg", alt: "A wide touchscreen and yellow worktable inside the Doka exhibition pavilion." },
+  { src: "img/doka/pic02.jpg", alt: "The bright pavilion interior with its long yellow table and wall displays." },
+  { src: "img/doka/pic03.jpg", alt: "Visitors examine a map on the exhibition screen." },
+  { src: "img/doka/pic04.jpg", alt: "An information window overlays a globe on the exhibit interface." },
+  { src: "img/doka/pic05.jpg", alt: "The yellow Doka pavilion illuminated at dusk." },
+  { src: "img/doka/pic06.jpg", alt: "An elevated view of the yellow pavilion and exhibition crowds." },
+  { src: "img/doka/pic07.jpg", alt: "The pedestrian approach between yellow exhibition structures." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const dokaCaseStudy = {
@@ -50,7 +47,7 @@ const dokaCaseStudy = {
   ],
   "hero": {
     "src": "img/doka/pic01.jpg",
-    "alt": "Doka at BAUMA, project overview",
+    "alt": "A wide touchscreen and yellow worktable inside the Doka exhibition pavilion.",
     "width": 1920,
     "height": 1217,
     "caption": "Doka Group · Interactive Reference Walls at BAUMA"

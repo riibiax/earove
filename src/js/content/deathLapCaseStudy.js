@@ -1,14 +1,11 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Death Lap", [
-  "img/deathlap/pic01.png",
-  "img/deathlap/pic02.png",
-  "img/deathlap/pic03.png",
-  "img/deathlap/pic04.png",
-  "img/deathlap/pic05.png",
-  "img/deathlap/pic06.png"
-]);
+const gallery = [
+  { src: "img/deathlap/pic01.png", alt: "An armed racing vehicle speeds past a fiery explosion." },
+  { src: "img/deathlap/pic02.png", alt: "Combat vehicles face an explosion on a city street." },
+  { src: "img/deathlap/pic03.png", alt: "Armed buggies race through a dusty canyon." },
+  { src: "img/deathlap/pic04.png", alt: "A hovering combat vehicle banks above desert rock." },
+  { src: "img/deathlap/pic05.png", alt: "Cars and aircraft converge on an explosion." },
+  { src: "img/deathlap/pic06.png", alt: "Vehicles race beneath a large airship in a dust cloud." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const deathLapCaseStudy = {

@@ -1,17 +1,14 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("The Skater", [
-  "img/skater/enhanced/pic01.jpg",
-  "img/skater/enhanced/pic02.jpg",
-  "img/skater/enhanced/pic03.jpg",
-  "img/skater/enhanced/pic04.jpg",
-  "img/skater/enhanced/pic05.jpg",
-  "img/skater/enhanced/pic06.jpg",
-  "img/skater/enhanced/pic07.jpg",
-  "img/skater/enhanced/pic09.jpg",
-  "img/skater/enhanced/pic10.jpg"
-]);
+const gallery = [
+  { src: "img/skater/enhanced/pic01.jpg", alt: "A phone is held over a winding track made from illustrated tiles." },
+  { src: "img/skater/enhanced/pic02.jpg", alt: "A blue die sits on a printed track tile." },
+  { src: "img/skater/enhanced/pic03.jpg", alt: "Hands position a curved track tile." },
+  { src: "img/skater/enhanced/pic04.jpg", alt: "Loose black-and-white tiles form a winding route." },
+  { src: "img/skater/enhanced/pic05.jpg", alt: "A hand holds a red and yellow paper shape." },
+  { src: "img/skater/enhanced/pic06.jpg", alt: "A phone screen shows the skater on an illustrated route." },
+  { src: "img/skater/enhanced/pic07.jpg", alt: "The skater appears against a grid of illustrated tiles on a phone." },
+  { src: "img/skater/enhanced/pic09.jpg", alt: "A yellow folded star appears over the track on a phone." },
+  { src: "img/skater/enhanced/pic10.jpg", alt: "A red overlay covers the skater game on a phone screen." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const skaterCaseStudy = {
@@ -51,7 +48,7 @@ const skaterCaseStudy = {
   ],
   "hero": {
     "src": "img/skater/enhanced/pic01.jpg",
-    "alt": "The Skater, project overview",
+    "alt": "A phone is held over a winding track made from illustrated tiles.",
     "width": 2800,
     "height": 1868,
     "caption": "The Skater · A physical paper world meets augmented reality"

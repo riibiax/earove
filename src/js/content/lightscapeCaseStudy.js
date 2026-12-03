@@ -1,14 +1,11 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Lightscape", [
-  "img/lightscape/pic01.jpg",
-  "img/lightscape/pic02.jpg",
-  "img/lightscape/pic03.jpg",
-  "img/lightscape/pic04.jpg",
-  "img/lightscape/pic05.jpg",
-  "img/lightscape/pic06.jpg"
-]);
+const gallery = [
+  { src: "img/lightscape/pic01.jpg", alt: "Soft red and white lights blend across the Lightscape display." },
+  { src: "img/lightscape/pic02.jpg", alt: "A thin pale curve crosses a dark blue field." },
+  { src: "img/lightscape/pic03.jpg", alt: "Red and pink lights glow above the dark landscape silhouette." },
+  { src: "img/lightscape/pic04.jpg", alt: "Blue and green lights glow above a black mountain silhouette." },
+  { src: "img/lightscape/pic05.jpg", alt: "The illuminated landscape panel viewed at an angle." },
+  { src: "img/lightscape/pic06.jpg", alt: "Blue, pink and white lights blend out of focus." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const lightscapeCaseStudy = {
@@ -47,7 +44,7 @@ const lightscapeCaseStudy = {
   ],
   "hero": {
     "src": "img/lightscape/pic01.jpg",
-    "alt": "Lightscape, project overview",
+    "alt": "Soft red and white lights blend across the Lightscape display.",
     "width": 1920,
     "height": 1280,
     "caption": "Lightscape · Landscape, data and mechanical movement"

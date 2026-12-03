@@ -1,16 +1,13 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("The Way", [
-  "img/vaudoise/pic01.png",
-  "img/vaudoise/pic02.png",
-  "img/vaudoise/pic03.png",
-  "img/vaudoise/pic04.png",
-  "img/vaudoise/pic05.png",
-  "img/vaudoise/pic06.png",
-  "img/vaudoise/pic07.png",
-  "img/vaudoise/pic08.png"
-]);
+const gallery = [
+  { src: "img/vaudoise/pic01.png", alt: "Chat messages overlay an illustrated interior in The Way." },
+  { src: "img/vaudoise/pic02.png", alt: "Numbered portrait choices appear above response buttons." },
+  { src: "img/vaudoise/pic03.png", alt: "A French dialogue prompt appears above two orange choices." },
+  { src: "img/vaudoise/pic04.png", alt: "Messages appear over an illustrated waterfront." },
+  { src: "img/vaudoise/pic05.png", alt: "A character profile displays an avatar and progress bars." },
+  { src: "img/vaudoise/pic06.png", alt: "A keypad overlays a dark illustrated scene." },
+  { src: "img/vaudoise/pic07.png", alt: "A final results screen shows two green charts." },
+  { src: "img/vaudoise/pic08.png", alt: "An illustrated envelope sits beneath a green results panel." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const vaudoiseCaseStudy = {
@@ -50,7 +47,7 @@ const vaudoiseCaseStudy = {
   ],
   "hero": {
     "src": "img/vaudoise/pic01.png",
-    "alt": "The Way, project overview",
+    "alt": "Chat messages overlay an illustrated interior in The Way.",
     "width": 1920,
     "height": 1080,
     "caption": "The Way · An interactive totem for Vaudoise Assurances"

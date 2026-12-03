@@ -1,18 +1,15 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("BauData", [
-  "img/baudata/pic01.jpg",
-  "img/baudata/pic02.jpg",
-  "img/baudata/pic03.jpg",
-  "img/baudata/pic04.jpg",
-  "img/baudata/pic05.jpg",
-  "img/baudata/pic06.jpg",
-  "img/baudata/pic07.jpg",
-  "img/baudata/pic08.jpg",
-  "img/baudata/pic09.jpg",
-  "img/baudata/pic10.jpg"
-]);
+const gallery = [
+  { src: "img/baudata/pic01.jpg", alt: "Layers of pink, orange and green peaks beneath a pale yellow sky." },
+  { src: "img/baudata/pic02.jpg", alt: "Deep blue mountain silhouettes beneath a yellow sky." },
+  { src: "img/baudata/pic03.jpg", alt: "Violet and blue ridgelines against a pale pink sky." },
+  { src: "img/baudata/pic04.jpg", alt: "Overlapping turquoise and blue ridges." },
+  { src: "img/baudata/pic05.jpg", alt: "Green and purple ridges beneath a vivid magenta sky." },
+  { src: "img/baudata/pic06.jpg", alt: "Thin blue ridges above a pink gradient." },
+  { src: "img/baudata/pic07.jpg", alt: "Pale pink mountain ranges beneath a cream sky." },
+  { src: "img/baudata/pic08.jpg", alt: "A peach mountain peak above lime-green foothills." },
+  { src: "img/baudata/pic09.jpg", alt: "Blue and turquoise ridgelines beneath a lavender sky." },
+  { src: "img/baudata/pic10.jpg", alt: "A pale ridgeline separates an orange sky from red foothills." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const baudataCaseStudy = {
@@ -62,7 +59,7 @@ const baudataCaseStudy = {
   ],
   "hero": {
     "src": "img/baudata/pic01.jpg",
-    "alt": "BauData, project overview",
+    "alt": "Layers of pink, orange and green peaks beneath a pale yellow sky.",
     "width": 2554,
     "height": 1340,
     "caption": "BauData · Data animation and generative landscapes"

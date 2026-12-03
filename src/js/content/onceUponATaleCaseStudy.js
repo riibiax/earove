@@ -1,16 +1,13 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Once Upon a Tale", [
-  "img/onceuponatale/pic01.png",
-  "img/onceuponatale/pic02.png",
-  "img/onceuponatale/pic03.png",
-  "img/onceuponatale/pic04.png",
-  "img/onceuponatale/pic05.png",
-  "img/onceuponatale/pic06.png",
-  "img/onceuponatale/pic07.png",
-  "img/onceuponatale/pic08.png"
-]);
+const gallery = [
+  { src: "img/onceuponatale/pic01.png", alt: "Black-and-white illustrated story panels show figures indoors." },
+  { src: "img/onceuponatale/pic02.png", alt: "A crescent moon hangs above a densely patterned forest." },
+  { src: "img/onceuponatale/pic03.png", alt: "A winding illustrated path passes a house and figures." },
+  { src: "img/onceuponatale/pic04.png", alt: "An intricate black-and-white drawing surrounds a figure in a long skirt." },
+  { src: "img/onceuponatale/pic05.png", alt: "Two figures face a bright opening in a dark patterned landscape." },
+  { src: "img/onceuponatale/pic06.png", alt: "An illustrated village scene with houses and small figures." },
+  { src: "img/onceuponatale/pic07.png", alt: "Decorative circular patterns frame characters in a black-and-white illustration." },
+  { src: "img/onceuponatale/pic08.png", alt: "A seated illustrated figure is framed by curling plant shapes." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const onceUponATaleCaseStudy = {
@@ -59,7 +56,7 @@ const onceUponATaleCaseStudy = {
   ],
   "hero": {
     "src": "img/onceuponatale/pic01.png",
-    "alt": "Once Upon a Tale, project overview",
+    "alt": "Black-and-white illustrated story panels show figures indoors.",
     "width": 841,
     "height": 612,
     "caption": "Once Upon a Tale · Physical cards and interactive storytelling"

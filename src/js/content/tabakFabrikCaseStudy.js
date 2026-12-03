@@ -1,20 +1,18 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Tabak Fabrik", [
-  "img/tabakfabrik/pic01.png",
-  "img/tabakfabrik/pic02.png",
-  "img/tabakfabrik/pic03.png",
-  "img/tabakfabrik/pic04.png",
-  "img/tabakfabrik/pic05.png",
-  "img/tabakfabrik/pic06.png",
-  "img/tabakfabrik/pic07.png"
-]);
+const gallery = [
+  { src: "img/tabakfabrik/pic01.png", alt: "A visitor faces a projection of a luminous figure at Tabak Fabrik." },
+  { src: "img/tabakfabrik/pic02.png", alt: "Figures crouch beneath a projection of radiating white lines." },
+  { src: "img/tabakfabrik/pic03.png", alt: "Visitors face a dense black-and-white particle projection." },
+  { src: "img/tabakfabrik/pic04.png", alt: "A silhouette stands beside a branching stream of light." },
+  { src: "img/tabakfabrik/pic05.png", alt: "Bright clusters of dots stretch across the projection wall." },
+  { src: "img/tabakfabrik/pic06.png", alt: "A tall column of white particles fills the centre of the projection." },
+  { src: "img/tabakfabrik/pic07.png", alt: "White lines fan outward across the projection surface." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const tabakFabrikCaseStudy = {
   "path": "/tabakFabrik",
   "title": "Tabak Fabrik",
+  searchTitle: "Tabak Fabrik – Generative art installation",
   "category": "Generative art",
   "introduction": "Personal memories translated into a generative visual narrative.",
   "highlights": [
@@ -50,7 +48,7 @@ const tabakFabrikCaseStudy = {
   ],
   "hero": {
     "src": "img/tabakfabrik/pic01.png",
-    "alt": "Tabak Fabrik, project overview",
+    "alt": "A visitor faces a projection of a luminous figure at Tabak Fabrik.",
     "width": 1920,
     "height": 1280,
     "caption": "Tabak Fabrik · Stills from a 12-minute generative visual piece"

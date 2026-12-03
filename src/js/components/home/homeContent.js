@@ -3,12 +3,12 @@ import projects from "../../projectData";
 /** Edit this ordered selection to curate the homepage. Shared routes and
  * thumbnails stay in projectData, so project pages and navigation keep working. */
 const selection = [
-  { path: "/evoka", category: "Interactive installations", description: "An installation that connects visitors' memories with Fribourg's archives" },
-  { path: "/spinny", title: "Spinny’s Journey", category: "Game development", description: "An independent game for Nintendo Switch and PC" },
-  { path: "/ansharonline", title: "Anshar Online", category: "Virtual reality", description: "A multiplayer journey through space" },
-  { path: "/tabakFabrik", title: "Tabak Fabrik", category: "Generative art", description: "Memories translated into a generative visual narrative" },
-  { path: "/spymuseum", title: "Spy Museum", category: "Interactive installations", description: "Interactive experiences for the Spy Museum in Berlin" },
-  { path: "/metec", title: "METEC", category: "Data visualisation", description: "Interactive 4K walls for Primetals Technologies" },
+  { path: "/evoka", thumbnailAlt: "A visitor sits at the touchscreen inside the wood and green fabric Èvokâ II booth.", category: "Interactive installations", description: "An installation that connects visitors' memories with Fribourg's archives" },
+  { path: "/spinny", thumbnailAlt: "A Nintendo Switch with red controllers displays Spinny's Journey.", title: "Spinny’s Journey", category: "Game development", description: "An independent game for Nintendo Switch and PC" },
+  { path: "/ansharonline", thumbnailAlt: "Spacecraft flank the Anshar Online title against coloured laser trails.", title: "Anshar Online", category: "Virtual reality", description: "A multiplayer journey through space" },
+  { path: "/tabakFabrik", thumbnailAlt: "Crouching figures beneath a starburst projection at Tabak Fabrik.", title: "Tabak Fabrik", category: "Generative art", description: "Memories translated into a generative visual narrative" },
+  { path: "/spymuseum", thumbnailAlt: "A visitor navigates green laser beams at the Spy Museum.", title: "Spy Museum", category: "Interactive installations", description: "Interactive experiences for the Spy Museum in Berlin" },
+  { path: "/metec", thumbnailAlt: "Suspended screens above the METEC exhibition stand.", title: "METEC", category: "Data visualisation", description: "Interactive 4K walls for Primetals Technologies" },
 ];
 
 export const featuredProjects = selection.map((entry) => ({

@@ -1,13 +1,10 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("42 Lausanne", [
-  "img/42/enhanced/pic01.jpg",
-  "img/42/enhanced/pic02.jpg",
-  "img/42/enhanced/pic03.jpg",
-  "img/42/enhanced/pic04.jpg",
-  "img/42/enhanced/pic05.jpg"
-]);
+const gallery = [
+  { src: "img/42/enhanced/pic01.jpg", alt: "The illuminated 42 Lausanne logo on a tiled wall." },
+  { src: "img/42/enhanced/pic02.jpg", alt: "A visitor gestures toward a screen set into the blue kiosk." },
+  { src: "img/42/enhanced/pic03.jpg", alt: "A visitor uses the control surface in front of the kiosk." },
+  { src: "img/42/enhanced/pic04.jpg", alt: "Two visitors look at a blue image on the kiosk display." },
+  { src: "img/42/enhanced/pic05.jpg", alt: "A visitor holds up a phone beside two wall-mounted displays." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const ecole42CaseStudy = {
@@ -49,7 +46,7 @@ const ecole42CaseStudy = {
   ],
   "hero": {
     "src": "img/42/enhanced/pic01.jpg",
-    "alt": "42 Lausanne, project overview",
+    "alt": "The illuminated 42 Lausanne logo on a tiled wall.",
     "width": 3840,
     "height": 2160,
     "caption": "42 Lausanne · Interactive installations and an AR treasure hunt"

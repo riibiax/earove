@@ -1,27 +1,25 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Anshar Online", [
-  "img/ao/pic01.jpg",
-  "img/ao/pic02.jpg",
-  "img/ao/pic03.jpg",
-  "img/ao/pic04.jpg",
-  "img/ao/pic05.jpg",
-  "img/ao/pic06.jpg",
-  "img/ao/pic07.jpg",
-  "img/ao/pic08.jpg",
-  "img/ao/pic09.jpg",
-  "img/ao/pic10.jpg",
-  "img/ao/pic11.jpg",
-  "img/ao/pic12.jpg",
-  "img/ao/pic13.jpg",
-  "img/ao/pic14.jpg"
-]);
+const gallery = [
+  { src: "img/ao/pic01.jpg", alt: "Spacecraft streak between sunlit city towers." },
+  { src: "img/ao/pic02.jpg", alt: "A spacecraft fires toward a target over orange terrain." },
+  { src: "img/ao/pic03.jpg", alt: "Spacecraft exchange fire in a rocky canyon." },
+  { src: "img/ao/pic04.jpg", alt: "Laser fire converges on a craft above a green landscape." },
+  { src: "img/ao/pic05.jpg", alt: "Yellow laser beams cross the path of a spacecraft." },
+  { src: "img/ao/pic06.jpg", alt: "A spacecraft flies between illuminated industrial structures." },
+  { src: "img/ao/pic07.jpg", alt: "A cockpit frames a view of ships and distant clouds." },
+  { src: "img/ao/pic08.jpg", alt: "Ships exchange fire inside a hangar." },
+  { src: "img/ao/pic09.jpg", alt: "A spacecraft approaches a circular blue-lit hatch." },
+  { src: "img/ao/pic10.jpg", alt: "A craft speeds down a symmetrical red-lit corridor." },
+  { src: "img/ao/pic11.jpg", alt: "A formation of spacecraft leaves bright engine trails." },
+  { src: "img/ao/pic12.jpg", alt: "Laser beams streak past a ship banking near a planet." },
+  { src: "img/ao/pic13.jpg", alt: "A spacecraft banks beneath an orbital structure." },
+  { src: "img/ao/pic14.jpg", alt: "Purple laser fire lights up a rocky battlefield." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const ansharOnlineCaseStudy = {
   "path": "/ansharonline",
   "title": "Anshar Online",
+  searchTitle: "Anshar Online – Multiplayer VR space adventure",
   "category": "Virtual reality",
   "introduction": "A multiplayer space adventure built for virtual reality.",
   "highlights": [
@@ -73,7 +71,7 @@ const ansharOnlineCaseStudy = {
   ],
   "hero": {
     "src": "img/ao/pic01.jpg",
-    "alt": "Anshar Online, project overview",
+    "alt": "Spacecraft streak between sunlit city towers.",
     "width": 2560,
     "height": 1440,
     "caption": "Anshar Online · Multiplayer space combat in VR"

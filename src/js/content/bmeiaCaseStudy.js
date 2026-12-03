@@ -1,12 +1,9 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("BMEIA Touchwall", [
-  "img/bmeia/enhanced/pic01.jpg",
-  "img/bmeia/enhanced/pic02.jpg",
-  "img/bmeia/enhanced/pic03.jpg",
-  "img/bmeia/enhanced/pic04.jpg"
-]);
+const gallery = [
+  { src: "img/bmeia/enhanced/pic01.jpg", alt: "A panoramic cityscape spans the BMEIA touchwall." },
+  { src: "img/bmeia/enhanced/pic02.jpg", alt: "Visitors gather around a map on the touchwall." },
+  { src: "img/bmeia/enhanced/pic03.jpg", alt: "A visitor points to a location on the illuminated map." },
+  { src: "img/bmeia/enhanced/pic04.jpg", alt: "Maps, photographs and text panels share the wide display." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const bmeiaCaseStudy = {
@@ -47,7 +44,7 @@ const bmeiaCaseStudy = {
   ],
   "hero": {
     "src": "img/bmeia/enhanced/pic01.jpg",
-    "alt": "BMEIA Touchwall, project overview",
+    "alt": "A panoramic cityscape spans the BMEIA touchwall.",
     "width": 3840,
     "height": 2160,
     "caption": "BMEIA Touchwall · Geospatial data and gigapixel imagery"

@@ -55,9 +55,20 @@ function renderDocument(page, siteName, publicPath, tags) {
 </html>`;
 }
 
-function renderSitemap(urls) {
-  const entries = urls.map((url) => `  <url><loc>${escapeHtml(url)}</loc></url>`).join("\n");
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries}\n</urlset>\n`;
+function renderSitemap(pages) {
+  const entries = pages.map(({ url, imageUrls = [] }) => {
+    const images = imageUrls.map((src) =>
+      `    <image:image><image:loc>${escapeHtml(src)}</image:loc></image:image>`
+    );
+    return [`  <url><loc>${escapeHtml(url)}</loc>`, ...images, "  </url>"].join("\n");
+  });
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
+    ...entries,
+    "</urlset>",
+    "",
+  ].join("\n");
 }
 
 module.exports = { renderDocument, renderSitemap };

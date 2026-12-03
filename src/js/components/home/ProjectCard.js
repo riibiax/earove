@@ -10,7 +10,7 @@ export default function ProjectCard({ project, priority = false }) {
     <article className="home-project">
       <Link className="home-project-link" to={projectPath(project.path)} reloadDocument>
         <div className="home-project-media">
-          <img src={assetUrl(image.src)} srcSet={imageSrcSet(image.sources)} sizes="(max-width: 640px) calc(100vw - 48px), 45vw" width={image.width} height={image.height} alt="" loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : "auto"} decoding="async"
+          <img src={assetUrl(image.src)} srcSet={imageSrcSet(image.sources)} sizes="(max-width: 640px) calc(100vw - 48px), 45vw" width={image.width} height={image.height} alt={project.thumbnailAlt} loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : "auto"} decoding="async"
             style={project.imagePosition ? { objectPosition: project.imagePosition } : undefined} />
         </div>
         <div className="home-project-caption">

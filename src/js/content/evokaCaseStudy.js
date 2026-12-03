@@ -1,6 +1,7 @@
 const evokaCaseStudy = {
   path: "/evoka",
   title: "Èvokâ II",
+  searchTitle: "Èvokâ II – Interactive installation at BCU Fribourg",
   category: "Interactive installations",
   introduction: "A memory of Fribourg becomes a way into its archives.",
   highlights: ["A memory of Fribourg", "nearly 70,000 images", "led frontend development in Unity", "indexing and searching the archive"],

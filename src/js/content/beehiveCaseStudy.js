@@ -1,15 +1,12 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("BeeHive Mons", [
-  "img/mons/pic01.jpg",
-  "img/mons/pic02.jpg",
-  "img/mons/pic03.jpg",
-  "img/mons/pic04.jpg",
-  "img/mons/pic05.jpg",
-  "img/mons/pic06.jpg",
-  "img/mons/pic07.jpg"
-]);
+const gallery = [
+  { src: "img/mons/pic01.jpg", alt: "The BeeHive wooden pavilion stands in a public square." },
+  { src: "img/mons/pic02.jpg", alt: "Visitors surround a touchscreen table inside the pavilion." },
+  { src: "img/mons/pic03.jpg", alt: "A visitor holds a phone horizontally inside the exhibit." },
+  { src: "img/mons/pic04.jpg", alt: "Visitors watch an interactive map on the wooden table." },
+  { src: "img/mons/pic05.jpg", alt: "A crowd gathers inside the wooden pavilion." },
+  { src: "img/mons/pic06.jpg", alt: "Two visitors explore a pale map on the tabletop display." },
+  { src: "img/mons/pic07.jpg", alt: "A seated audience faces a screen inside the pavilion." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const beehiveCaseStudy = {
@@ -50,7 +47,7 @@ const beehiveCaseStudy = {
   ],
   "hero": {
     "src": "img/mons/pic01.jpg",
-    "alt": "BeeHive Mons, project overview",
+    "alt": "The BeeHive wooden pavilion stands in a public square.",
     "width": 1313,
     "height": 739,
     "caption": "BeeHive Mons · Café Europa, European Capital of Culture 2015"

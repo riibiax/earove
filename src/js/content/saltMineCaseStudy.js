@@ -1,16 +1,13 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Berchtesgaden Salt Mine", [
-  "img/saltmine/pic01.jpg",
-  "img/saltmine/pic02.jpg",
-  "img/saltmine/pic03.jpg",
-  "img/saltmine/pic04.jpg",
-  "img/saltmine/pic05.jpg",
-  "img/saltmine/pic06.jpg",
-  "img/saltmine/pic07.jpg",
-  "img/saltmine/pic08.jpg"
-]);
+const gallery = [
+  { src: "img/saltmine/pic01.jpg", alt: "A visitor faces a luminous landscape projected in the dark salt mine." },
+  { src: "img/saltmine/pic02.jpg", alt: "Two pale projected figures reach upward in the dark." },
+  { src: "img/saltmine/pic03.jpg", alt: "A solitary figure emerges in white points of light." },
+  { src: "img/saltmine/pic04.jpg", alt: "A low landscape formed from a band of white particles." },
+  { src: "img/saltmine/pic05.jpg", alt: "A luminous human figure stands with arms spread." },
+  { src: "img/saltmine/pic06.jpg", alt: "A thin wave of particles extends across the dark scene." },
+  { src: "img/saltmine/pic07.jpg", alt: "Several luminous figures cluster together on the ground." },
+  { src: "img/saltmine/pic08.jpg", alt: "A small amber light illuminates the rocky mine passage." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const saltMineCaseStudy = {
@@ -45,7 +42,7 @@ const saltMineCaseStudy = {
   "technologies": [],
   "hero": {
     "src": "img/saltmine/pic01.jpg",
-    "alt": "Berchtesgaden Salt Mine, project overview",
+    "alt": "A visitor faces a luminous landscape projected in the dark salt mine.",
     "width": 1772,
     "height": 1064,
     "caption": "The Treasure Chamber · SaltTimeJourney"

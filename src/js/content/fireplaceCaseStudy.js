@@ -1,10 +1,7 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Fireplace", [
-  "img/fireplace/pic01.jpg",
-  "img/fireplace/pic02.jpg"
-]);
+const gallery = [
+  { src: "img/fireplace/pic01.jpg", alt: "A phone stands beside the Fireplace cube glowing blue." },
+  { src: "img/fireplace/pic02.jpg", alt: "A phone stands beside the Fireplace cube glowing green." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const fireplaceCaseStudy = {
@@ -43,7 +40,7 @@ const fireplaceCaseStudy = {
   ],
   "hero": {
     "src": "img/fireplace/pic01.jpg",
-    "alt": "Fireplace, project overview",
+    "alt": "A phone stands beside the Fireplace cube glowing blue.",
     "width": 1920,
     "height": 1372,
     "caption": "Fireplace · An experimental domestic light device"

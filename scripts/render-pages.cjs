@@ -65,9 +65,9 @@ async function renderPages() {
   const personId = `${homepage}#andrea`;
   const pages = await Promise.all(pageRoutes.map(async ({ project, path, load }) => {
     const study = byPath.get(project);
-    const title = study ? `${study.title} | ${name}` : `${name} | Software Engineer & Creative Technologist`;
+    const title = study ? `${study.searchTitle || study.title} | ${name}` : `${name} | Software Engineer & Creative Technologist`;
     const description = study ? descriptions[project] || study.introduction
-      : "Andrea Rovescalli is a senior software engineer in Lausanne, Switzerland. Explore selected work in creative technology, interactive installations, real-time 3D and XR.";
+      : "Explore interactive installations, real-time 3D and XR projects by Andrea Rovescalli, a senior software engineer in Lausanne, Switzerland.";
     const url = absolute(path.slice(1));
     // Use the compact cover art instead of the 5.6 MiB Death Lap hero.
     const image = project === "/deathlap"
@@ -91,7 +91,8 @@ async function renderPages() {
     const markup = renderToString(createElement(StaticRouter, {
       basename: basePath, location: `${basePath}${path.slice(1)}`,
     }, createElement(Page)));
-    return { path, title, description, url, imageUrl, imageAlt: image.alt,
+    const imageUrls = study ? [...new Set([study.hero, ...(study.gallery || [])].map(({ src }) => absolute(src)))] : [];
+    return { path, title, description, url, imageUrls, imageUrl, imageAlt: image.alt,
       imageWidth: image.width, imageHeight: image.height, schema, markup,
       type: study ? "article" : "website", bodyClass: study ? "case-study-active" : "editorial-home-active" };
   }));

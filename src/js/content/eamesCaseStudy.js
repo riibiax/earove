@@ -1,15 +1,12 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Re-Think the Eames", [
-  "img/eames/enhanced/pic01.jpg",
-  "img/eames/enhanced/pic02.jpg",
-  "img/eames/enhanced/pic03.jpg",
-  "img/eames/enhanced/pic04.jpg",
-  "img/eames/enhanced/pic05.jpg",
-  "img/eames/enhanced/pic06.jpg",
-  "img/eames/enhanced/pic07.jpg"
-]);
+const gallery = [
+  { src: "img/eames/enhanced/pic01.jpg", alt: "Triangular projections flank a central staircase in the Eames installation." },
+  { src: "img/eames/enhanced/pic02.jpg", alt: "Visitors look up at architectural images projected overhead." },
+  { src: "img/eames/enhanced/pic03.jpg", alt: "Visitors enter the dark installation through a red-lit doorway." },
+  { src: "img/eames/enhanced/pic04.jpg", alt: "A visitor leans toward an opening in the exhibition wall." },
+  { src: "img/eames/enhanced/pic05.jpg", alt: "A projected wheel fills the triangular screen above a visitor." },
+  { src: "img/eames/enhanced/pic06.jpg", alt: "A seated presenter gestures beside a model in a spotlight." },
+  { src: "img/eames/enhanced/pic07.jpg", alt: "Illuminated triangular panels frame a passage between stepped seats." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const eamesCaseStudy = {
@@ -55,7 +52,7 @@ const eamesCaseStudy = {
   ],
   "hero": {
     "src": "img/eames/enhanced/pic01.jpg",
-    "alt": "Re-Think the Eames, project overview",
+    "alt": "Triangular projections flank a central staircase in the Eames installation.",
     "width": 3000,
     "height": 2000,
     "caption": "Re-Think the Eames · Salone del Mobile, Milan 2013"

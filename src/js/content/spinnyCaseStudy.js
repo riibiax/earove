@@ -1,23 +1,21 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Spinny’s Journey", [
-  "img/spinny/pic01.png",
-  "img/spinny/pic02.png",
-  "img/spinny/pic03.png",
-  "img/spinny/pic04.png",
-  "img/spinny/pic05.png",
-  "img/spinny/pic06.jpg",
-  "img/spinny/pic07.png",
-  "img/spinny/pic08.png",
-  "img/spinny/pic09.png",
-  "img/spinny/pic10.png"
-]);
+const gallery = [
+  { src: "img/spinny/pic01.png", alt: "A small craft follows a curved track through a bright green forest." },
+  { src: "img/spinny/pic02.png", alt: "A tiny craft navigates a sandy playfield with green obstacles." },
+  { src: "img/spinny/pic03.png", alt: "Colourful obstacles line a bend in a paved course." },
+  { src: "img/spinny/pic04.png", alt: "A ring floats beside glowing lights in a dark blue level." },
+  { src: "img/spinny/pic05.png", alt: "A spacecraft navigates bolts and metal parts on a dark course." },
+  { src: "img/spinny/pic06.jpg", alt: "The stage results screen displays a completion time and stars." },
+  { src: "img/spinny/pic07.png", alt: "The French end-of-game screen reads Fin de partie." },
+  { src: "img/spinny/pic08.png", alt: "Rows of coloured obstacles flank a narrow path." },
+  { src: "img/spinny/pic09.png", alt: "A level summary overlays a forest course." },
+  { src: "img/spinny/pic10.png", alt: "A winding course runs between trees and evenly spaced obstacles." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const spinnyCaseStudy = {
   "path": "/spinny",
   "title": "Spinny’s Journey",
+  searchTitle: "Spinny’s Journey – Indie game for Nintendo Switch and PC",
   "category": "Game development",
   "introduction": "A small alien, a spinning spaceship and a 2D action-puzzle adventure.",
   "highlights": [

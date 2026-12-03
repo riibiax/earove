@@ -97,7 +97,7 @@ module.exports = (env, argv) => {
       })),
       new HtmlWebpackPlugin({
         filename: "sitemap.xml",
-        templateContent: () => renderSitemap([...pages.map(({ url }) => url), ...documentUrls]),
+        templateContent: () => renderSitemap([...pages, ...documentUrls.map((url) => ({ url }))]),
         chunks: [],
         inject: false,
         minify: false,

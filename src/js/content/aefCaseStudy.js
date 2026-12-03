@@ -1,16 +1,13 @@
-import createGallery from "./createGallery";
-
-// Reorder images here; every local path is validated before publication.
-const gallery = createGallery("Ars Electronica Festival", [
-  "img/aef/pic01.jpg",
-  "img/aef/pic02.jpg",
-  "img/aef/pic03.jpg",
-  "img/aef/pic04.jpg",
-  "img/aef/pic05.jpg",
-  "img/aef/pic06.jpg",
-  "img/aef/pic07.jpg",
-  "img/aef/pic08.jpg"
-]);
+const gallery = [
+  { src: "img/aef/pic01.jpg", alt: "Projected globe with an information card and a matching tabletop display." },
+  { src: "img/aef/pic02.jpg", alt: "Visitors stand in front of the projected globe." },
+  { src: "img/aef/pic03.jpg", alt: "A visitor explores the globe on the angled touchscreen." },
+  { src: "img/aef/pic04.jpg", alt: "A hand touches the globe beneath a wall projection." },
+  { src: "img/aef/pic05.jpg", alt: "Information panels appear over the globe on both displays." },
+  { src: "img/aef/pic06.jpg", alt: "The tabletop display faces a wall-sized map." },
+  { src: "img/aef/pic07.jpg", alt: "Visitors gather around the illuminated map table." },
+  { src: "img/aef/pic08.jpg", alt: "A visitor leans over the touchscreen map." },
+];
 
 /** Project copy and credits, kept separate from the shared page layout. */
 const aefCaseStudy = {
@@ -50,7 +47,7 @@ const aefCaseStudy = {
   ],
   "hero": {
     "src": "img/aef/pic01.jpg",
-    "alt": "Ars Electronica Festival, project overview",
+    "alt": "Projected globe with an information card and a matching tabletop display.",
     "width": 2362,
     "height": 1564,
     "caption": "Ars Electronica Festival 2016 · Space research and geodata"
